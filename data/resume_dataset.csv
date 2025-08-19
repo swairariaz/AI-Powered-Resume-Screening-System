@@ -1,0 +1,19 @@
+filename,text,category
+data_science_1.pdf,"John Doe Education: MS in Computer Science Skills: Python, Machine Learning, SQL, Data Analysis Experience: 2 years as Data Analyst at XYZ Corp.",Data Science
+data_science_2.pdf,"Sarah Chen Education: BS in Statistics Skills: Python, TensorFlow, Pandas, SQL Experience: 1 year internship at DataCorp.",Data Science
+data_science_3.pdf,"Mike Brown Education: PhD in Data Science Skills: R, Python, NLP, Big Data Experience: 3 years as Data Scientist at Analytics Inc.",Data Science
+data_science_4.pdf,"Rachel Kim Education: MS in Data Science Skills: Scikit-learn, Keras, Data Visualization Experience: 1 year at Data Insights as Data Engineer.",Data Science
+data_science_5.pdf,"Tom Lee Education: BS in Statistics Skills: PyTorch, Statistical Modeling, Data Mining Experience: 2 years at StatCorp as Analyst.",Data Science
+data_science_6.pdf,"Emma Patel Education: PhD in AI Skills: Hadoop, Spark, Predictive Analytics Experience: 3 years at BigData Inc.",Data Science
+ui_ux_1.pdf,"Jane Smith Education: BA in Graphic Design Skills: Figma, Adobe XD, User Research, Prototyping Experience: 1 year as freelance UI designer.",UI/UX
+ui_ux_2.pdf,"Emily Davis Education: BS in Interaction Design Skills: Sketch, InVision, UX Testing Experience: 2 years at Design Studio as UI/UX designer.",UI/UX
+ui_ux_3.pdf,"Liam Wilson Education: MA in Design Skills: Adobe XD, Figma, Wireframing Experience: 6 months internship at UX Agency.",UI/UX
+ui_ux_4.pdf,"Sophie Brown Education: BA in UX Design Skills: User Testing, Interaction Design, Axure Experience: 1 year at DesignLab.",UI/UX
+ui_ux_5.pdf,"Noah Green Education: BS in HCI Skills: Usability Testing, Balsamiq, UI Animation Experience: 2 years at UX Studio.",UI/UX
+ui_ux_6.pdf,"Ava White Education: MA in Design Skills: Persona Development, Journey Mapping, Heuristic Evaluation Experience: 6 months at UX Firm.",UI/UX
+web_dev_1.pdf,"Alex Lee Education: BS in Software Engineering Skills: HTML, JavaScript, React, CSS Experience: 3 years building web apps at ABC Corp.",Web Dev
+web_dev_2.pdf,"Priya Sharma Education: BS in Computer Science Skills: Node.js, JavaScript, Vue.js Experience: 2 years as Full-Stack Developer at TechCo.",Web Dev
+web_dev_3.pdf,"Tom Nguyen Education: Diploma in Web Development Skills: HTML, Python, Django, CSS Experience: 1 year freelance web developer.",Web Dev
+web_dev_4.pdf,"Liam Scott Education: BS in IT Skills: Angular, TypeScript, Bootstrap Experience: 3 years at WebTech.",Web Dev
+web_dev_5.pdf,"Olivia Khan Education: Diploma in Web Dev Skills: PHP, Laravel, jQuery Experience: 2 years at CodeCo.",Web Dev
+web_dev_6.pdf,"Ethan Roy Education: BS in CS Skills: Ruby on Rails, Sass, Webpack Experience: 1 year at RailCorp.",Web Dev
